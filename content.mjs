@@ -17,6 +17,7 @@ export const order = [
   'doctorate-in-design-upc',
   'porco-rosso',
   'antic-de-la-placa',
+  'casa',
   'ohm',
   'fap-for-playmakers',
   'vigor-mood',
@@ -278,6 +279,63 @@ const homeHero = L('Home page hero', 'Portada', 'Portada');
 const onePage = L('One-page website · responsive', 'Web de una página · responsive', "Web d'una pàgina · responsive");
 
 export const projects = [
+  {
+    slug: 'casa',
+    goal: L(
+      'Bring what a household has to keep track of — shopping, chores, gifts, money — into one app that anyone at home can use without explanations.',
+      'Reunir lo que hay que tener controlado en una casa —compra, tareas, regalos, dinero— en una sola app que cualquiera de la familia pueda usar sin explicaciones.',
+      "Reunir el que cal tenir controlat en una casa —compra, tasques, regals, diners— en una sola app que qualsevol de la família pugui fer servir sense explicacions.",
+    ),
+    title: 'Casa',
+    tags: ['uxui', 'web'],
+    category: L('Product design · Web app', 'Diseño de producto · App web', 'Disseny de producte · App web'),
+    short: L(
+      'A shared app to run the household: shopping, chores, gifts and finances.',
+      'Una app compartida para organizar la casa: compra, tareas, regalos y finanzas.',
+      'Una app compartida per organitzar la casa: compra, tasques, regals i finances.',
+    ),
+    body: [
+      L(
+        'Casa is a personal project: a web app that installs on the phone and that the whole family shares through a household code. It keeps working offline, and changes sync when the connection returns.',
+        'Casa es un proyecto personal: una app web que se instala en el móvil y que toda la familia comparte con un código de hogar. Sigue funcionando sin conexión y los cambios se sincronizan al recuperarla.',
+        "Casa és un projecte personal: una app web que s'instal·la al mòbil i que tota la família comparteix amb un codi de llar. Continua funcionant sense connexió i els canvis se sincronitzen quan es recupera.",
+      ),
+      L(
+        'It has five sections. Shopping sorts products by aisle and suggests what may be running out, based on how often it is bought. The home wish list is ordered by priority. Chores earn points according to effort. At Christmas, everyone keeps their own gift list. Finances are private: each person only sees their own.',
+        'Tiene cinco secciones. Compra ordena los productos por secciones del súper y sugiere lo que puede faltar según cada cuánto se compra. La lista de cosas para casa va por prioridad. Las tareas suman puntos según el esfuerzo. En Navidad, cada uno tiene su lista de regalos. Las finanzas son privadas: cada persona solo ve las suyas.',
+        "Té cinc seccions. Compra ordena els productes per seccions del súper i suggereix el que pot faltar segons cada quant es compra. La llista de coses per a casa va per prioritat. Les tasques sumen punts segons l'esforç. Per Nadal, cadascú té la seva llista de regals. Les finances són privades: cada persona només veu les seves.",
+      ),
+      L(
+        'The screens show sample data.',
+        'Las pantallas muestran datos de ejemplo.',
+        "Les pantalles mostren dades d'exemple.",
+      ),
+    ],
+    meta: [
+      ['Skills', L('Product definition · UX/UI design · Web app', 'Definición de producto · Diseño UX/UI · App web', 'Definició de producte · Disseny UX/UI · App web')],
+      ['Type', L('Personal project · installable web app (PWA)', 'Proyecto personal · app web instalable (PWA)', 'Projecte personal · app web instal·lable (PWA)')],
+      ['Scope', L('5 sections · light & dark mode · works offline', '5 secciones · modo claro y oscuro · funciona sin conexión', '5 seccions · mode clar i fosc · funciona sense connexió')],
+      ['Tools', L('HTML · CSS · JavaScript · Firebase · AI-assisted coding', 'HTML · CSS · JavaScript · Firebase · programación con ayuda de IA', "HTML · CSS · JavaScript · Firebase · programació amb ajuda d'IA")],
+      ['Languages', L('Catalan', 'Catalán', 'Català')],
+    ],
+    card: { phones: ['casa/chores.jpg', 'casa/shopping.jpg', 'casa/finances.jpg'], bg: '#1F4A37' },
+    frame: 'phone',
+    gallery: [
+      [
+        ['casa/shopping.jpg', L('Shopping list with suggestions', 'Lista de la compra con sugerencias', 'Llista de la compra amb suggeriments')],
+        ['casa/home-list.jpg', L('Things for the home, by priority', 'Cosas para casa, por prioridad', 'Coses per a casa, per prioritat')],
+        ['casa/chores.jpg', L('Chores and family points', 'Tareas y puntos de la familia', 'Tasques i punts de la família')],
+        ['casa/christmas.jpg', L('Christmas gift lists', 'Listas de regalos de Navidad', 'Llistes de regals de Nadal')],
+        ['casa/finances.jpg', L('Personal finances', 'Finanzas personales', 'Finances personals')],
+      ],
+      [
+        ['casa/chores-search.jpg', L('Searching for a chore', 'Buscador de tareas', 'Cercador de tasques')],
+        ['casa/finances-chart.jpg', L('Spending by section and by month', 'Gastos por sección y por mes', 'Despeses per secció i per mes')],
+        ['casa/shopping-dark.jpg', L('Shopping list in dark mode', 'Lista de la compra en modo oscuro', 'Llista de la compra en mode fosc')],
+        ['casa/finances-dark.jpg', L('Finances in dark mode', 'Finanzas en modo oscuro', 'Finances en mode fosc')],
+      ],
+    ],
+  },
   {
     slug: 'ohm',
     goal: L(
